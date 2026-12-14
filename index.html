@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'none'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Spendlog</title>
+<meta name="description" content="A private expense log that lives on your iPhone. No accounts, no cloud.">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F1F5EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#10172A" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spendlog">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="font" type="font/woff2" href="slab-700.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="slab-500.woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <main id="view" tabindex="-1"></main>
+  <nav id="tabs" aria-label="Main"></nav>
+</div>
+<dialog id="sheet" class="sheet" aria-labelledby="sh-title"></dialog>
+<dialog id="confirm" class="confirm" aria-labelledby="cf-title"></dialog>
+<div id="toast-root" aria-live="polite"></div>
+<noscript><p style="padding:24px;font-family:sans-serif">Spendlog needs JavaScript turned on to run.</p></noscript>
+<script type="module" src="app.js"></script>
+</body>
+</html>
